@@ -1,10 +1,14 @@
 # PaperPick WordPress Blog Theme Plugins
 
-## License
-This project is licensed under the MIT License.  
-
-For commercial use, such as integrating this project into products sold on platforms like ThemeForest, please contact **techtauba.vocabhurry@gmail.com** to discuss licensing terms.
-
 ## List of Plugins
 - Plugin 1 (upcoming...)
 - More plugins coming soon...
+
+## License
+
+Copyright © 2024 GOUSE. All rights reserved.
+
+**These are paid commercial plugins. A valid license is required to use them.**  
+**Use, copying, modification, redistribution, and resale require prior written permission.**
+
+- **For purchase and licensing inquiries:** techtauba.vocabhurry@gmail.com
